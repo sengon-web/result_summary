@@ -113,7 +113,7 @@ body {
 .score-decription #description {
     font-size: 0.7rem;
     text-align: center;
-    padding: 0 10px 0 10px;
+    padding: 0 13px;
     color: hsla(var(--Light-lavender), 0.9);
 }
 
