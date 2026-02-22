@@ -39,7 +39,6 @@
 body {
     background-color: var(--Pale-blue);
     display: flex;
-    flex-flow: column wrap;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
